@@ -8,11 +8,36 @@ This programme is the actual programme used for this series of meetings at 1st L
 
 | **Week** | **Summary** |
 | -------- | ----------- |
-| 1 | Recognising component. Resistors. Clear instructions. |
+| 1 | Recognising components. Resistors. Clear instructions game. |
 | 2 | Breadboard prototyping - Morse code circuits. |
 | 3 | |
 | 4 | Patrol websites. |
 | 5 | Projects, including soldering #1 |
-| 6 | Projects, including soldering #1 |
+| 6 | Projects, including soldering #2 |
 | - | //half-term// |
-| 7 | |
+| 7 | Raspberry Jam |
+| 8 | Pi robots #1. Motors and initial programming. |
+| 9 | Pi robots #2. Building the chassis. |
+| 10 | Pi robots #3. Sensors and final programming. |
+| 11 | GPS hike under the full moon. |
+
+### Basic Evening Schedule
+
+A typical evening might be structured as follows:
+
+7.15 Evening begins, flag break, patrol inspections, instructions for the evening.
+7.30 Game.
+7.45 Main activity.
+8.35 Game.
+8.50 Debrief, notices, flag down.
+9.00 ...and relax...
+
+### Week 1 - Electronic components
+
+The purpose of this evening is to introduce various components. A number of games were played to achieve this:
+
+1. Bring it Ohm! See Scout resources for details.
+2. Matching cards with diagram and schematic symbols to cards with descriptions of various components. Then matching these to actual components. There wasn't necessarily a 1-to-1 correspondence though!
+3. A variation on Kim's game, where an item is removed and the Scout needs to describe the missing component and its typical function.
+4. Blind-fold obstacle course relay race. (Computers need clear instructions, so this was an exercise in giving clear instructions.)
+
