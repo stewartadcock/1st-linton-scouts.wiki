@@ -41,3 +41,15 @@ The purpose of this evening is to introduce various components. A number of game
 3. A variation on Kim's game, where an item is removed and the Scout needs to describe the missing component and its typical function.
 4. Blind-fold obstacle course relay race. (Computers need clear instructions, so this was an exercise in giving clear instructions.)
 
+# Week 2 - Morse Code Circuit
+
+During earlier an earlier term, as part of the Communicator Activity Badge, the Scouts had used a buzzer-curcuit for communicating with Morse Code. While the "transmit" part of the circuit was not used, the Patrols each followed instructions to build these circuits on a breadboard. The purpose was to learn about and to practise using breadboards for electronic prototyping.
+
+After this, there was a demo using Wi-Fi to communicate between a tablet and a Raspberry Pi on with was running a Python script (see morse.py in the repository) to generate Morse code from a typed sentence, with output to a buzzer via the Raspberry Pi's GPIO ports.
+
+The Scouts echoed some simple messages with their Morse code circuits.
+
+# Week 3 - Off-theme Activity.
+
+
+
