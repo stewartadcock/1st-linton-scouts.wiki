@@ -25,12 +25,16 @@ This programme is the actual programme used for this series of meetings at 1st L
 
 A typical evening might be structured as follows:
 
-7.15 Evening begins, flag break, patrol inspections, instructions for the evening.
-7.30 Game.
-7.45 Main activity.
-8.35 Game.
-8.50 Debrief, notices, flag down.
-9.00 ...and relax...
+* 7.15 - Evening begins, flag break, patrol inspections, instructions for the evening.
+* 7.30 - Game.
+* 7.45 - Main activity.
+* 8.35 - Game.
+* 8.50 - Debrief, notices, flag down.
+* 9.00 - ...and relax...
+
+### Week 0 - Robot Wars
+
+The final meeting of the previous term was a Robot Wars-style competition. The robots were, mostly, RC cars and the house robot a Vileda floor cleaner! The Scouts really enjoyed this, and it triggered the thematic idea presented here.
 
 ### Week 1 - Electronic components
 
@@ -40,6 +44,8 @@ The purpose of this evening is to introduce various components. A number of game
 2. Matching cards with diagram and schematic symbols to cards with descriptions of various components. Then matching these to actual components. There wasn't necessarily a 1-to-1 correspondence though!
 3. A variation on Kim's game, where an item is removed and the Scout needs to describe the missing component and its typical function.
 4. Blind-fold obstacle course relay race. (Computers need clear instructions, so this was an exercise in giving clear instructions.)
+
+A Scout gave a short talk about geocaching - towards his hobbies badge, but on topic!
 
 # Week 2 - Morse Code Circuit
 
@@ -51,5 +57,10 @@ The Scouts echoed some simple messages with their Morse code circuits.
 
 # Week 3 - Off-theme Activity.
 
+Cooking activity, but with some on-theme games. PLs will work on "Raspberry Jam" planning for week 7.
 
+Drawing computer peripherals: input, output, storage.
+Blind-fold relay race.
+
+# Week 4 - Patrol Websites
 
