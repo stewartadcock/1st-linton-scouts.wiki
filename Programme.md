@@ -57,10 +57,23 @@ The Scouts echoed some simple messages with their Morse code circuits.
 
 # Week 3 - Off-theme Activity.
 
-Cooking activity, but with some on-theme games. PLs will work on "Raspberry Jam" planning for week 7.
+Cooking activity, but with some on-theme games. PLs will worked on "Raspberry Jam" planning for week 7.
 
 Drawing computer peripherals: input, output, storage.
 Blind-fold relay race.
 
 # Week 4 - Patrol Websites
 
+Each Patrol will create a patrol website.
+
+# Weeks 5 and 6 - Electronic Projects
+
+A series of electronics projects are available for the Scouts to choose between. These include some soldering requirements.
+
+- USB-powered colour-changing lights
+- Light-up greeting cards
+- Traffic light breadboards
+- How to use a multimeter
+- ...
+
+# Weeks 7, 8 and 9 - Raspberry Pi Robots
