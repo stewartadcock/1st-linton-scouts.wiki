@@ -4,3 +4,6 @@ This is a repository of materials created for and by the 1st Linton Scouts for t
 
 Visit the [repository](https://github.com/stewartadcock/1st-linton-scouts) for program files, schematics, and other documents.
 
+Visit the [website](http://stewartadcock.github.io/1st-linton-scouts/) for media and other resources.
+
+
