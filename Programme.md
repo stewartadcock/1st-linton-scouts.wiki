@@ -14,7 +14,7 @@ This programme is the actual programme used for this series of meetings at 1st L
 | 4 | Patrol websites. |
 | 5 | Projects, including soldering #1 |
 | 6 | Projects, including soldering #2 |
-| - | //half-term// |
+| - | half-term__ |
 | 7 | Raspberry Jam |
 | 8 | Pi robots #1. Motors and initial programming. |
 | 9 | Pi robots #2. Building the chassis. |
@@ -47,7 +47,7 @@ The purpose of this evening is to introduce various components. A number of game
 
 A Scout gave a short talk about geocaching - towards his hobbies badge, but on topic!
 
-# Week 2 - Morse Code Circuit
+### Week 2 - Morse Code Circuit
 
 During earlier an earlier term, as part of the Communicator Activity Badge, the Scouts had used a buzzer-curcuit for communicating with Morse Code. While the "transmit" part of the circuit was not used, the Patrols each followed instructions to build these circuits on a breadboard. The purpose was to learn about and to practise using breadboards for electronic prototyping.
 
@@ -55,18 +55,18 @@ After this, there was a demo using Wi-Fi to communicate between a tablet and a R
 
 The Scouts echoed some simple messages with their Morse code circuits.
 
-# Week 3 - Off-theme Activity.
+### Week 3 - Off-theme Activity.
 
 Cooking activity, but with some on-theme games. PLs will worked on "Raspberry Jam" planning for week 7.
 
 Drawing computer peripherals: input, output, storage.
 Blind-fold relay race.
 
-# Week 4 - Patrol Websites
+### Week 4 - Patrol Websites
 
 Each Patrol will create a patrol website.
 
-# Weeks 5 and 6 - Electronic Projects
+### Weeks 5 and 6 - Electronic Projects
 
 A series of electronics projects are available for the Scouts to choose between. These include some soldering requirements.
 
@@ -79,4 +79,4 @@ A series of electronics projects are available for the Scouts to choose between.
 - Morse code circuits
 - ...
 
-# Weeks 7, 8 and 9 - Raspberry Pi Robots
+### Weeks 7, 8 and 9 - Raspberry Pi Robots
