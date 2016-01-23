@@ -14,7 +14,7 @@ This programme is the actual programme used for this series of meetings at 1st L
 | 4 | Patrol websites. |
 | 5 | Projects, including soldering #1 |
 | 6 | Projects, including soldering #2 |
-| - | half-term__ |
+| - | _half-term_ |
 | 7 | Raspberry Jam |
 | 8 | Pi robots #1. Motors and initial programming. |
 | 9 | Pi robots #2. Building the chassis. |
@@ -79,4 +79,11 @@ A series of electronics projects are available for the Scouts to choose between.
 - Morse code circuits
 - ...
 
-### Weeks 7, 8 and 9 - Raspberry Pi Robots
+### Week 7 - "Raspberry Jam"
+
+### Weeks 8, 9 and 10 - Raspberry Pi Robots
+
+Building Raspberry Pi based robots.
+
+### Week 11 - GPS Hike
+
