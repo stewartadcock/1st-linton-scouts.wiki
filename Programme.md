@@ -74,6 +74,9 @@ A series of electronics projects are available for the Scouts to choose between.
 - Light-up greeting cards
 - Traffic light breadboards
 - How to use a multimeter
+- Vibrating bugs
+- Credit card torches
+- Morse code circuits
 - ...
 
 # Weeks 7, 8 and 9 - Raspberry Pi Robots
