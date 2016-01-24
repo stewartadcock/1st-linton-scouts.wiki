@@ -1,11 +1,11 @@
 # Scout Badge Requirements
 
-The official source of badge requirement details is on the (Scout Website)[https://members.scouts.org.uk/supportresources/search?cat=7,64].
+The official source of badge requirement details is on the [Scout Website](https://members.scouts.org.uk/supportresources/search?cat=7,64).
 
 The specific requirements are found at:
-- (Electronics)[https://members.scouts.org.uk/supportresources/4361/electronics-activity-badge/?cat=7,64,779&moduleID=10]
-- (Digital Citizen)[https://members.scouts.org.uk/supportresources/4282/digital-citizen-staged-activity-badge/?cat=7,64,780&moduleID=10]
-- (Digital Maker)[https://members.scouts.org.uk/supportresources/4283/digital-maker-staged-activity-badge/?cat=7,64,780&moduleID=10]
+- [Electronics](https://members.scouts.org.uk/supportresources/4361/electronics-activity-badge/?cat=7,64,779&moduleID=10)
+- [Digital Citizen](https://members.scouts.org.uk/supportresources/4282/digital-citizen-staged-activity-badge/?cat=7,64,780&moduleID=10)
+- [Digital Maker](https://members.scouts.org.uk/supportresources/4283/digital-maker-staged-activity-badge/?cat=7,64,780&moduleID=10)
 
 ## How Each Requirement Will be Met by the Programme
 
