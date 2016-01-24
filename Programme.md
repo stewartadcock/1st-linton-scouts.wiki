@@ -77,13 +77,20 @@ A series of electronics projects are available for the Scouts to choose between.
 - Vibrating bugs
 - Credit card torches
 - Morse code circuits
+- Throwies
 - ...
 
 ### Week 7 - "Raspberry Jam"
 
 ### Weeks 8, 9 and 10 - Raspberry Pi Robots
 
-Building Raspberry Pi based robots.
+Building Raspberry Pi based robots. 
+
+These robots will be used in our future Robot Olympics meeting, subsequent to this term.
 
 ### Week 11 - GPS Hike
+
+Instead of using the usual map and compass, we will hike using GPS for both navigation and for tracking progress along our route.
+
+This just happens to be a full-moon too.
 
