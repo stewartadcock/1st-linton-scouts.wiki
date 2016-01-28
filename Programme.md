@@ -66,6 +66,12 @@ Blind-fold relay race.
 
 Each Patrol will create a patrol website.
 
+We used Mozilla SeaMonkey to edit a copy of the Linton Scouts Website. Each patrol then added a patrol page to the site. See:
+- Cobras
+- Owls
+- Stags
+- Eagles
+
 ### Weeks 5 and 6 - Electronic Projects
 
 A series of electronics projects are available for the Scouts to choose between. These include some soldering requirements.
