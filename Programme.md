@@ -88,9 +88,15 @@ A series of electronics projects are available for the Scouts to choose between.
 
 ### Week 7 - "Raspberry Jam"
 
+The older Scouts are organising a [Raspberry Jam](https://www.raspberrypi.org/jam/) event. Scouts' parent and siblings are invited. We hope to have some special guests in attendance.
+
 ### Weeks 8, 9 and 10 - Raspberry Pi Robots
 
-Building Raspberry Pi based robots. 
+Building Raspberry Pi based robots is expected to fill three weeks of activities. Nominally, these weeks are:
+
+1. Connecting and operating motors.
+2. Designing and constructing the chassis.
+3. Connecting sensors and programming.
 
 These robots will be used in our future Robot Olympics meeting, subsequent to this term.
 
