@@ -88,7 +88,13 @@ A series of electronics projects are available for the Scouts to choose between.
 
 ### Week 7 - "Raspberry Jam"
 
-The older Scouts are organising a [Raspberry Jam](https://www.raspberrypi.org/jam/) event. Scouts' parent and siblings are invited. We hope to have some special guests in attendance.
+The older Scouts organised a [Raspberry Jam](https://www.raspberrypi.org/jam/) event. Scouts' parents and siblings were invited. We had to have some special guests in attendance.
+
+The first 25 minutes consisted of a series of short presentations, with guest appearances from former 1st Linton Scout @RaspberryPiGuy1, and 1st Swavesey Scout Leader @AndyBateyPi, talking about they Raspberry Pi community and @SkyHighPi, respectively. 1st Linton Scout Leader @StewartAdcock introduced the Raspberry Pi and described how the recently introduced Pi Zero has made programming and electronics projects much more accessible to families and schools (albeit with the current short supply). A Scout said a few words on RetroPie, and another asked for donations for two-way radios, for future hikes and camps. @StewartAdcock demonstrated how an internet connected Robot could be built for under £25, and in under 5 minutes.
+
+Several projects/demos were on display.
+
+Tea and coffee was available.
 
 ### Weeks 8, 9 and 10 - Raspberry Pi Robots
 
