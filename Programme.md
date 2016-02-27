@@ -57,7 +57,7 @@ The Scouts echoed some simple messages with their Morse code circuits.
 
 ### Week 3 - Off-theme Activity.
 
-Cooking activity, but with some on-theme games. PLs will worked on "Raspberry Jam" planning for week 7.
+Cooking activity, but with some on-theme games. PLs worked on "Raspberry Jam" planning for week 7.
 
 Drawing computer peripherals: input, output, storage.
 Blind-fold relay race.
