@@ -14,7 +14,7 @@ This programme is the actual programme used for this series of meetings at 1st L
 | 4 | Patrol websites. |
 | 5 | Projects, including soldering #1 |
 | 6 | Projects, including soldering #2 |
-| - | _half-term_ |
+| _half-term_ | _no meeting_ - Some project links were sent to each Scout |
 | 7 | Raspberry Jam |
 | 8 | Pi robots #1. Motors and initial programming. |
 | 9 | Pi robots #2. Building the chassis. |
@@ -86,15 +86,28 @@ A series of electronics projects are available for the Scouts to choose between.
 - Throwies
 - ...
 
+### Half-term
+
+Some project links were sent to all Scouts.
+
 ### Week 7 - "Raspberry Jam"
 
 The older Scouts organised a [Raspberry Jam](https://www.raspberrypi.org/jam/) event. Scouts' parents and siblings were invited. We had to have some special guests in attendance.
 
-The first 25 minutes consisted of a series of short presentations, with guest appearances from former 1st Linton Scout @RaspberryPiGuy1, and 1st Swavesey Scout Leader @AndyBateyPi, talking about they Raspberry Pi community and @SkyHighPi, respectively. 1st Linton Scout Leader @StewartAdcock introduced the Raspberry Pi and described how the recently introduced Pi Zero has made programming and electronics projects much more accessible to families and schools (albeit with the current short supply). A Scout said a few words on RetroPie, and another asked for donations for two-way radios, for future hikes and camps. @StewartAdcock demonstrated how an internet connected Robot could be built for under £25, and in under 5 minutes.
+The first 25 minutes consisted of a series of short presentations, with guest appearances from former 1st Linton Scout @RaspberryPiGuy1, and 1st Swavesey Scout Leader @AndyBateyPi, talking about they Raspberry Pi community and @SkyHighPi, respectively. 1st Linton Scout Leader @StewartAdcock introduced the Raspberry Pi and described how the recently launched Pi Zero has made programming and electronics projects much more accessible to families and schools (albeit with the current short supply). A Scout said a few words on RetroPie, and another asked for donations for two-way radios, for future hikes and camps. @StewartAdcock demonstrated how an internet connected Robot could be built for under £25, and in under 5 minutes.
 
-Several projects/demos were on display.
+Several projects/demos were on display. Including:
+* Sonic Pi
+* Pi-Sheep - the 5 minute robot
+* motion sensor traffic lights game
+* Robot with Pi camera
+* Retro Pie
+* Minecraft
+* Raspberry Pi, Programming for kids, magazines and books, and CamJam EduKit worksheets
+* 2 x MindStorm Lego robots
+* Plus several "bare" Raspberry Pis for people to feel!
 
-Tea and coffee was available.
+Tea and coffee was available. (I would have offered some pie, had I given it some more thought!)
 
 ### Weeks 8, 9 and 10 - Raspberry Pi Robots
 
