@@ -8,6 +8,7 @@ This programme is the actual programme used for this series of meetings at 1st L
 
 | **Week** | **Summary** |
 | -------- | ----------- |
+| _Previous_ | Robot Wars |
 | 1 | Recognising components. Resistors. Clear instructions game. |
 | 2 | Breadboard prototyping - Morse code circuits. |
 | 3 | |
